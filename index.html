@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wix Demo Landing Page</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; font-family:sans-serif; }
+  body { background:#f4f4f4; }
+  header { background:#2c3e50; color:white; padding:20px; display:flex; justify-content:space-between; align-items:center; }
+  header h1 { font-size:24px; }
+  nav a { color:white; text-decoration:none; margin-left:20px; font-weight:600; }
+  .hero { display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; padding:80px 20px; background:#27ae60; color:white; }
+  .hero h2 { font-size:36px; margin-bottom:20px; }
+  .hero p { font-size:18px; margin-bottom:30px; max-width:600px; }
+  .hero button { padding:12px 30px; font-size:16px; border:none; background:#e67e22; color:white; cursor:pointer; border-radius:5px; transition:0.3s; }
+  .hero button:hover { background:#d35400; }
+  .features { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:20px; padding:60px 20px; }
+  .feature { background:white; padding:30px; border-radius:10px; text-align:center; transition:0.3s; }
+  .feature:hover { transform:translateY(-5px); box-shadow:0 5px 15px rgba(0,0,0,0.1); }
+  .feature h3 { margin-bottom:15px; color:#27ae60; }
+  .cta { text-align:center; padding:60px 20px; background:#34495e; color:white; }
+  .cta button { padding:14px 35px; font-size:18px; background:#e74c3c; border:none; border-radius:5px; cursor:pointer; transition:0.3s; }
+  .cta button:hover { background:#c0392b; }
+  footer { background:#2c3e50; color:white; text-align:center; padding:20px; font-size:14px; }
+  @media(max-width:600px){ .hero h2{ font-size:28px; } .hero p{ font-size:16px; } }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>HerKey</h1>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Services</a>
+    <a href="#">Portfolio</a>
+    <a href="#">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Build Your Dream Landing Page</h2>
+  <p>Create responsive, high-converting landing pages with clean design and fast performance for any brand.</p>
+  <button>Get Started</button>
+</section>
+
+<section class="features">
+  <div class="feature">
+    <h3>Responsive Design</h3>
+  <p>Seamlessly adapts to mobile, tablet, and desktop screens.</p>
+  </div>
+  <div class="feature">
+    <h3>Conversion Focused</h3>
+    <p>Layouts designed to maximize clicks and signups.</p>
+  </div>
+  <div class="feature">
+    <h3>Template Customization</h3>
+    <p>Align pages perfectly with brand guidelines and identity.</p>
+  </div>
+  <div class="feature">
+    <h3>Fast Loading</h3>
+    <p>Optimized assets and clean code for instant loading.</p>
+  </div>
+  <div class="feature">
+    <h3>Collaborative Workflow</h3>
+    <p>Built with feedback loops to meet project requirements efficiently.</p>
+  </div>
+</section>
+
+<section class="cta">
+  <h2>Ready to Launch Your Page?</h2>
+  <button>Start Your Project</button>
+</section>
+
+<footer>
+  &copy; 2025 HerKey. All rights reserved.
+</footer>
+
+</body>
+</html>
